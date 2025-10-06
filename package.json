@@ -1,0 +1,23 @@
+{
+  "name": "harry-potter",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "cls && nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "backend"
+  ],
+  "author": "Matheus Gomes Leitão",
+  "license": "MIT",
+  "description": "Exercícios sobre harry-potter banco de dados",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {}
+}
